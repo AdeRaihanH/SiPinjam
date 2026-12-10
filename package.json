@@ -8,6 +8,7 @@
     "backend": "npm --prefix backend run dev",
     "app": "npm --prefix app start",
     "export:android": "npm --prefix app run export:android",
-    "export:web": "npm --prefix app run export:web"
+    "export:web": "npm --prefix app run export:web",
+    "health": "curl -s https://sipinjam-api.vercel.app/health"
   }
 }
