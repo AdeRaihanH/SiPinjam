@@ -13,7 +13,7 @@ Ade Raihan Hanafi - NIM 21120124140118
 | APK Android | [Unduh APK](https://expo.dev/artifacts/eas/yZKSU9Ud03O6qGysK9tfH1i4ZC4gHAVnzTOOxjvGw3U.apk) · [halaman build](https://expo.dev/accounts/aderaihanhanafi/projects/sipinjam/builds/0256482b-9221-40d3-adbd-157da0aae0b8) | Profil `preview`, build type `apk`, versi 1.0.0 (versionCode 3), redesign Forest & Sage |
 | API produksi | <https://sipinjam-api.vercel.app> | Cek <https://sipinjam-api.vercel.app/health> |
 
-> Catatan: jika API lambat saat pertama dibuka (cold-start), tunggu 10-20 detik lalu refresh.
+> Catatan: jika API lambat saat pertama dibuka (cold-start), tunggu 10-20 detik lalu refresh. Lihat `docs/TROUBLESHOOTING.md`.
 
 ## Fitur
 
